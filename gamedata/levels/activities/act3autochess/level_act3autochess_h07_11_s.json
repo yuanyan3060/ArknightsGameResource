@@ -1741,7 +1741,7 @@
     {
       "motionMode": 0,
       "startPosition": {
-        "row": 3,
+        "row": 2,
         "col": 8
       },
       "endPosition": {
@@ -1761,7 +1761,7 @@
           "type": 8,
           "time": 0.0,
           "position": {
-            "row": 4,
+            "row": 1,
             "col": 7
           },
           "reachOffset": {
@@ -1777,20 +1777,6 @@
           "position": {
             "row": 1,
             "col": 1
-          },
-          "reachOffset": {
-            "x": 0.0,
-            "y": 0.0
-          },
-          "randomizeReachOffset": false,
-          "reachDistance": 0.0
-        },
-        {
-          "type": 8,
-          "time": 0.0,
-          "position": {
-            "row": 2,
-            "col": 7
           },
           "reachOffset": {
             "x": 0.0,
@@ -2257,6 +2243,10 @@
             "m_value": false
           },
           "groundBoundImmune": {
+            "m_defined": false,
+            "m_value": false
+          },
+          "isolateImmune": {
             "m_defined": false,
             "m_value": false
           }
